@@ -1,3 +1,3 @@
 Welcome to the nvt4j wiki!
 
-Downloads
+[Downloads](https://github.com/dankex/nvt4j/wiki/Downloads)
